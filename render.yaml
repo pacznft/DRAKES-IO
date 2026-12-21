@@ -1,0 +1,7 @@
+services:
+  - type: web
+    name: osdrakes-io-deitou-sem-sono
+    runtime: node
+    plan: free
+    buildCommand: npm install
+    startCommand: npm start

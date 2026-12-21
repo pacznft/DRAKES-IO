@@ -1,0 +1,16 @@
+{
+  "name": "osdrakes-io-deitou-sem-sono",
+  "version": "1.0.0",
+  "private": true,
+  "description": "osDrakes.io deitou sem sono — jogo + multiplayer online (Render Free)",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "ws": "^8.23.4"
+  }
+}
